@@ -1,16 +1,5 @@
 [
     {
-        "id": "player-1",
-        "name": "Dante Moore",
-        "unit": "offense",
-        "position": "QB",
-        "height": "6' 3\"",
-        "age": "22",
-        "weight": "206",
-        "stats": "",
-        "logo": "https://raw.githubusercontent.com/TalanK-8/big_board_creator/main/images/logos/OregonLogo.png"
-    },
-    {
         "id": "player-2",
         "name": "Darian Mensah",
         "unit": "offense",
@@ -264,17 +253,6 @@
         "logo": "https://raw.githubusercontent.com/TalanK-8/big_board_creator/main/images/logos/LSULogo.png"
     },
     {
-        "id": "player-25",
-        "name": "Julian Sayin",
-        "unit": "offense",
-        "position": "QB",
-        "height": "6' 1\"",
-        "age": "22",
-        "weight": "208",
-        "stats": "",
-        "logo": "https://raw.githubusercontent.com/TalanK-8/big_board_creator/main/images/logos/OhioStateLogo.png"
-    },
-    {
         "id": "player-26",
         "name": "A'Mauri Washington",
         "unit": "defense",
@@ -493,17 +471,6 @@
         "weight": "246",
         "stats": "",
         "logo": "https://raw.githubusercontent.com/TalanK-8/big_board_creator/main/images/logos/LSULogo.png"
-    },
-    {
-        "id": "player-46",
-        "name": "DJ Lagway",
-        "unit": "offense",
-        "position": "QB",
-        "height": "6' 3\"",
-        "age": "22",
-        "weight": "229",
-        "stats": "",
-        "logo": "https://raw.githubusercontent.com/TalanK-8/big_board_creator/main/images/logos/BaylorLogo.png"
     },
     {
         "id": "player-47",
@@ -781,17 +748,6 @@
         "logo": "https://raw.githubusercontent.com/TalanK-8/big_board_creator/main/images/logos/MichiganLogo.png"
     },
     {
-        "id": "player-72",
-        "name": "LaNorris Sellers",
-        "unit": "offense",
-        "position": "QB",
-        "height": "6' 3\"",
-        "age": "22",
-        "weight": "238",
-        "stats": "",
-        "logo": "https://raw.githubusercontent.com/TalanK-8/big_board_creator/main/images/logos/SouthCarolinaLogo.png"
-    },
-    {
         "id": "player-73",
         "name": "Anthony Donkoh",
         "unit": "offense",
@@ -924,17 +880,6 @@
         "logo": "https://raw.githubusercontent.com/TalanK-8/big_board_creator/main/images/logos/GeorgiaLogo.png"
     },
     {
-        "id": "player-85",
-        "name": "Marcel Reed",
-        "unit": "offense",
-        "position": "QB",
-        "height": "6' 1\"",
-        "age": "23",
-        "weight": "185",
-        "stats": "",
-        "logo": "https://raw.githubusercontent.com/TalanK-8/big_board_creator/main/images/logos/TexasA&MLogo.png"
-    },
-    {
         "id": "player-86",
         "name": "Darius Taylor",
         "unit": "offense",
@@ -957,28 +902,6 @@
         "logo": "https://raw.githubusercontent.com/TalanK-8/big_board_creator/main/images/logos/USCLogo.png"
     },
     {
-        "id": "player-88",
-        "name": "Sam Leavitt",
-        "unit": "offense",
-        "position": "QB",
-        "height": "6' 2\"",
-        "age": "22",
-        "weight": "216",
-        "stats": "",
-        "logo": "https://raw.githubusercontent.com/TalanK-8/big_board_creator/main/images/logos/LSULogo.png"
-    },
-    {
-        "id": "player-89",
-        "name": "CJ Bailey",
-        "unit": "offense",
-        "position": "QB",
-        "height": "6' 6\"",
-        "age": "21",
-        "weight": "220",
-        "stats": "",
-        "logo": "https://raw.githubusercontent.com/TalanK-8/big_board_creator/main/images/logos/NCStateLogo.png"
-    },
-    {
         "id": "player-90",
         "name": "Aidan Chiles",
         "unit": "offense",
@@ -988,39 +911,6 @@
         "weight": "220",
         "stats": "",
         "logo": "https://raw.githubusercontent.com/TalanK-8/big_board_creator/main/images/logos/NorthwesternLogo.png"
-    },
-    {
-        "id": "player-91",
-        "name": "Jackson Arnold",
-        "unit": "offense",
-        "position": "QB",
-        "height": "6' 1\"",
-        "age": "23",
-        "weight": "220",
-        "stats": "",
-        "logo": "https://raw.githubusercontent.com/TalanK-8/big_board_creator/main/images/logos/UNLVLogo.png"
-    },
-    {
-        "id": "player-92",
-        "name": "Nico Iamaleava",
-        "unit": "offense",
-        "position": "QB",
-        "height": "6' 6\"",
-        "age": "23",
-        "weight": "215",
-        "stats": "",
-        "logo": "https://raw.githubusercontent.com/TalanK-8/big_board_creator/main/images/logos/UCLALogo.png"
-    },
-    {
-        "id": "player-93",
-        "name": "Demond Williams Jr.",
-        "unit": "offense",
-        "position": "QB",
-        "height": "5' 11\"",
-        "age": "21",
-        "weight": "191",
-        "stats": "",
-        "logo": "https://raw.githubusercontent.com/TalanK-8/big_board_creator/main/images/logos/WashingtonLogo.png"
     },
     {
         "id": "player-94",
@@ -1034,61 +924,6 @@
         "logo": "https://raw.githubusercontent.com/TalanK-8/big_board_creator/main/images/logos/IndianaLogo.png"
     },
     {
-        "id": "player-95",
-        "name": "Luke Kromenhoek",
-        "unit": "offense",
-        "position": "QB",
-        "height": "6' 4\"",
-        "age": "22",
-        "weight": "220",
-        "stats": "",
-        "logo": "https://raw.githubusercontent.com/TalanK-8/big_board_creator/main/images/logos/USFLogo.png"
-    },
-    {
-        "id": "player-96",
-        "name": "Walker White",
-        "unit": "offense",
-        "position": "QB",
-        "height": "6' 4\"",
-        "age": "22",
-        "weight": "225",
-        "stats": "",
-        "logo": "https://raw.githubusercontent.com/TalanK-8/big_board_creator/main/images/logos/CentralArkansasLogo.png"
-    },
-    {
-        "id": "player-97",
-        "name": "Jake Merklinger",
-        "unit": "offense",
-        "position": "QB",
-        "height": "6' 3\"",
-        "age": "22",
-        "weight": "215",
-        "stats": "",
-        "logo": "https://raw.githubusercontent.com/TalanK-8/big_board_creator/main/images/logos/UConnLogo.png"
-    },
-    {
-        "id": "player-98",
-        "name": "Air Noland",
-        "unit": "offense",
-        "position": "QB",
-        "height": "6' 2\"",
-        "age": "22",
-        "weight": "214",
-        "stats": "",
-        "logo": "https://raw.githubusercontent.com/TalanK-8/big_board_creator/main/images/logos/MemphisLogo.png"
-    },
-    {
-        "id": "player-99",
-        "name": "Hauss Hejny",
-        "unit": "offense",
-        "position": "QB",
-        "height": "6' 0\"",
-        "age": "21",
-        "weight": "206",
-        "stats": "",
-        "logo": "https://raw.githubusercontent.com/TalanK-8/big_board_creator/main/images/logos/ColoradoStateLogo.png"
-    },
-    {
         "id": "player-100",
         "name": "Owen McCown",
         "unit": "offense",
@@ -1100,17 +935,6 @@
         "logo": "https://raw.githubusercontent.com/TalanK-8/big_board_creator/main/images/logos/UTSALogo.png"
     },
     {
-        "id": "player-101",
-        "name": "Avery Johnson",
-        "unit": "offense",
-        "position": "QB",
-        "height": "6' 3\"",
-        "age": "22",
-        "weight": "200",
-        "stats": "",
-        "logo": "https://raw.githubusercontent.com/TalanK-8/big_board_creator/main/images/logos/KansasStateLogo.png"
-    },
-    {
         "id": "player-102",
         "name": "Trinidad Chambliss",
         "unit": "offense",
@@ -1120,17 +944,6 @@
         "weight": "205",
         "stats": "",
         "logo": "https://raw.githubusercontent.com/TalanK-8/big_board_creator/main/images/logos/OleMissLogo.png"
-    },
-    {
-        "id": "player-103",
-        "name": "Drake Lindsey",
-        "unit": "offense",
-        "position": "QB",
-        "height": "6' 5\"",
-        "age": "22",
-        "weight": "230",
-        "stats": "",
-        "logo": "https://raw.githubusercontent.com/TalanK-8/big_board_creator/main/images/logos/MinnesotaLogo.png"
     },
     {
         "id": "player-104",
@@ -1219,28 +1032,6 @@
         "weight": "203",
         "stats": "",
         "logo": "https://raw.githubusercontent.com/TalanK-8/big_board_creator/main/images/logos/WakeForestLogo.png"
-    },
-    {
-        "id": "player-112",
-        "name": "Jaden Craig",
-        "unit": "offense",
-        "position": "QB",
-        "height": "6' 3\"",
-        "age": "23",
-        "weight": "230",
-        "stats": "",
-        "logo": "https://raw.githubusercontent.com/TalanK-8/big_board_creator/main/images/logos/TCULogo.png"
-    },
-    {
-        "id": "player-113",
-        "name": "Devon Dampier",
-        "unit": "offense",
-        "position": "QB",
-        "height": "5' 11\"",
-        "age": "23",
-        "weight": "210",
-        "stats": "",
-        "logo": "https://raw.githubusercontent.com/TalanK-8/big_board_creator/main/images/logos/UtahLogo.png"
     },
     {
         "id": "player-114",
@@ -2088,28 +1879,6 @@
         "weight": "190",
         "stats": "",
         "logo": "https://raw.githubusercontent.com/TalanK-8/big_board_creator/main/images/logos/MississippiStateLogo.png"
-    },
-    {
-        "id": "player-191",
-        "name": "Dylan Lonergan",
-        "unit": "offense",
-        "position": "QB",
-        "height": "6' 2\"",
-        "age": "23",
-        "weight": "210",
-        "stats": "",
-        "logo": "https://raw.githubusercontent.com/TalanK-8/big_board_creator/main/images/logos/RutgersLogo.png"
-    },
-    {
-        "id": "player-192",
-        "name": "Anthony Colandrea",
-        "unit": "offense",
-        "position": "QB",
-        "height": "6' 0\"",
-        "age": "23",
-        "weight": "205",
-        "stats": "",
-        "logo": "https://raw.githubusercontent.com/TalanK-8/big_board_creator/main/images/logos/NebraskaLogo.png"
     },
     {
         "id": "player-193",
@@ -5533,17 +5302,6 @@
         "logo": "https://raw.githubusercontent.com/TalanK-8/big_board_creator/main/images/logos/GeorgiaSouthernLogo.png"
     },
     {
-        "id": "player-504",
-        "name": "Luke Weaver",
-        "unit": "offense",
-        "position": "QB",
-        "height": "6' 2\"",
-        "age": "23",
-        "weight": "210",
-        "stats": "",
-        "logo": "https://raw.githubusercontent.com/TalanK-8/big_board_creator/main/images/logos/SanJoseStateLogo.png"
-    },
-    {
         "id": "player-505",
         "name": "Noah Kim",
         "unit": "offense",
@@ -5577,17 +5335,6 @@
         "logo": "https://raw.githubusercontent.com/TalanK-8/big_board_creator/main/images/logos/NorthTexasLogo.png"
     },
     {
-        "id": "player-508",
-        "name": "Davis Warren",
-        "unit": "offense",
-        "position": "QB",
-        "height": "6' 2\"",
-        "age": "25",
-        "weight": "195",
-        "stats": "",
-        "logo": "https://raw.githubusercontent.com/TalanK-8/big_board_creator/main/images/logos/StanfordLogo.png"
-    },
-    {
         "id": "player-509",
         "name": "Ashton Daniels",
         "unit": "offense",
@@ -5608,17 +5355,6 @@
         "weight": "207",
         "stats": "",
         "logo": "https://raw.githubusercontent.com/TalanK-8/big_board_creator/main/images/logos/BoiseStateLogo.png"
-    },
-    {
-        "id": "player-511",
-        "name": "Camden Coleman",
-        "unit": "offense",
-        "position": "QB",
-        "height": "6' 3\"",
-        "age": "23",
-        "weight": "225",
-        "stats": "",
-        "logo": "https://raw.githubusercontent.com/TalanK-8/big_board_creator/main/images/logos/JamesMadisonLogo.png"
     },
     {
         "id": "player-512",
@@ -5674,16 +5410,5 @@
         "weight": "235",
         "stats": "",
         "logo": "https://raw.githubusercontent.com/TalanK-8/big_board_creator/main/images/logos/DukeLogo.png"
-    },
-    {
-        "id": "player-517",
-        "name": "Lincoln Kienholz",
-        "unit": "offense",
-        "position": "QB",
-        "height": "6' 2\"",
-        "age": "23",
-        "weight": "215",
-        "stats": "",
-        "logo": "https://raw.githubusercontent.com/TalanK-8/big_board_creator/main/images/logos/LouisvilleLogo.png"
     }
 ]
