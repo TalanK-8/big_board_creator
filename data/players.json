@@ -473,17 +473,6 @@
         "logo": "https://raw.githubusercontent.com/TalanK-8/big_board_creator/main/images/logos/LSULogo.png"
     },
     {
-        "id": "player-47",
-        "name": "Mike Matthews",
-        "unit": "offense",
-        "position": "WR",
-        "height": "6' 1\"",
-        "age": "22",
-        "weight": "198",
-        "stats": "",
-        "logo": "https://raw.githubusercontent.com/TalanK-8/big_board_creator/main/images/logos/TennesseeLogo.png"
-    },
-    {
         "id": "player-48",
         "name": "Aaron Scott Jr.",
         "unit": "defense",
@@ -1188,17 +1177,6 @@
         "logo": "https://raw.githubusercontent.com/TalanK-8/big_board_creator/main/images/logos/PennStateLogo.png"
     },
     {
-        "id": "player-128",
-        "name": "Fluff Bothwell",
-        "unit": "offense",
-        "position": "RB",
-        "height": "5' 10\"",
-        "age": "22",
-        "weight": "230",
-        "stats": "",
-        "logo": "https://raw.githubusercontent.com/TalanK-8/big_board_creator/main/images/logos/MississippiStateLogo.png"
-    },
-    {
         "id": "player-129",
         "name": "Wayshawn Parker",
         "unit": "offense",
@@ -1221,17 +1199,6 @@
         "logo": "https://raw.githubusercontent.com/TalanK-8/big_board_creator/main/images/logos/AuburnLogo.png"
     },
     {
-        "id": "player-131",
-        "name": "Malachi Hosley",
-        "unit": "offense",
-        "position": "RB",
-        "height": "5' 10\"",
-        "age": "22",
-        "weight": "205",
-        "stats": "",
-        "logo": "https://raw.githubusercontent.com/TalanK-8/big_board_creator/main/images/logos/GeorgiaTechLogo.png"
-    },
-    {
         "id": "player-132",
         "name": "Jalen Buckley",
         "unit": "offense",
@@ -1251,7 +1218,7 @@
         "age": "23",
         "weight": "201",
         "stats": "",
-        "logo": "https://raw.githubusercontent.com/TalanK-8/big_board_creator/main/images/logos/CharlotteLogo.png"
+        "logo": "https://raw.githubusercontent.com/TalanK-8/big_board_creator/main/images/logos/UCLALogo.png"
     },
     {
         "id": "player-134",
@@ -1408,17 +1375,6 @@
         "logo": "https://raw.githubusercontent.com/TalanK-8/big_board_creator/main/images/logos/FresnoStateLogo.png"
     },
     {
-        "id": "player-148",
-        "name": "Luke Yoder",
-        "unit": "offense",
-        "position": "RB",
-        "height": "5' 11\"",
-        "age": "22",
-        "weight": "205",
-        "stats": "",
-        "logo": "https://raw.githubusercontent.com/TalanK-8/big_board_creator/main/images/logos/LehighLogo.png"
-    },
-    {
         "id": "player-149",
         "name": "Anthony Woods",
         "unit": "offense",
@@ -1452,17 +1408,6 @@
         "logo": "https://raw.githubusercontent.com/TalanK-8/big_board_creator/main/images/logos/MiamiOhioLogo.png"
     },
     {
-        "id": "player-152",
-        "name": "Roderick Robinson II",
-        "unit": "offense",
-        "position": "RB",
-        "height": "6' 1\"",
-        "age": "22",
-        "weight": "235",
-        "stats": "",
-        "logo": "https://raw.githubusercontent.com/TalanK-8/big_board_creator/main/images/logos/UABLogo.png"
-    },
-    {
         "id": "player-153",
         "name": "Jamal Roberts",
         "unit": "offense",
@@ -1485,17 +1430,6 @@
         "logo": "https://raw.githubusercontent.com/TalanK-8/big_board_creator/main/images/logos/KansasStateLogo.png"
     },
     {
-        "id": "player-155",
-        "name": "Bryson Washington",
-        "unit": "offense",
-        "position": "RB",
-        "height": "6' 0\"",
-        "age": "22",
-        "weight": "216",
-        "stats": "",
-        "logo": "https://raw.githubusercontent.com/TalanK-8/big_board_creator/main/images/logos/AuburnLogo.png"
-    },
-    {
         "id": "player-156",
         "name": "Jordan Marshall",
         "unit": "offense",
@@ -1505,17 +1439,6 @@
         "weight": "216",
         "stats": "",
         "logo": "https://raw.githubusercontent.com/TalanK-8/big_board_creator/main/images/logos/MichiganLogo.png"
-    },
-    {
-        "id": "player-157",
-        "name": "King Miller",
-        "unit": "offense",
-        "position": "RB",
-        "height": "6' 0\"",
-        "age": "22",
-        "weight": "215",
-        "stats": "",
-        "logo": "https://raw.githubusercontent.com/TalanK-8/big_board_creator/main/images/logos/USCLogo.png"
     },
     {
         "id": "player-158",
@@ -1563,7 +1486,7 @@
     },
     {
         "id": "player-162",
-        "name": "Reeed Harris",
+        "name": "Reed Harris",
         "unit": "offense",
         "position": "WR",
         "height": "6' 5\"",
@@ -1626,17 +1549,6 @@
         "weight": "182",
         "stats": "",
         "logo": "https://raw.githubusercontent.com/TalanK-8/big_board_creator/main/images/logos/FloridaLogo.png"
-    },
-    {
-        "id": "player-168",
-        "name": "Duce Robinson",
-        "unit": "offense",
-        "position": "WR",
-        "height": "6' 6\"",
-        "age": "22",
-        "weight": "230",
-        "stats": "",
-        "logo": "https://raw.githubusercontent.com/TalanK-8/big_board_creator/main/images/logos/FloridaStateLogo.png"
     },
     {
         "id": "player-169",
@@ -1826,17 +1738,6 @@
         "logo": "https://raw.githubusercontent.com/TalanK-8/big_board_creator/main/images/logos/OklahomaLogo.png"
     },
     {
-        "id": "player-186",
-        "name": "Jayce Brown",
-        "unit": "offense",
-        "position": "WR",
-        "height": "5' 11\"",
-        "age": "22",
-        "weight": "175",
-        "stats": "",
-        "logo": "https://raw.githubusercontent.com/TalanK-8/big_board_creator/main/images/logos/LSULogo.png"
-    },
-    {
         "id": "player-187",
         "name": "London Humphreys",
         "unit": "offense",
@@ -1936,17 +1837,6 @@
         "logo": "https://raw.githubusercontent.com/TalanK-8/big_board_creator/main/images/logos/PennStateLogo.png"
     },
     {
-        "id": "player-198",
-        "name": "Dante Dowdell",
-        "unit": "offense",
-        "position": "RB",
-        "height": "6' 2\"",
-        "age": "22",
-        "weight": "227",
-        "stats": "",
-        "logo": "https://raw.githubusercontent.com/TalanK-8/big_board_creator/main/images/logos/GeorgiaLogo.png"
-    },
-    {
         "id": "player-199",
         "name": "Gavin Sawchuk",
         "unit": "offense",
@@ -1956,28 +1846,6 @@
         "weight": "205",
         "stats": "",
         "logo": "https://raw.githubusercontent.com/TalanK-8/big_board_creator/main/images/logos/NorthwesternLogo.png"
-    },
-    {
-        "id": "player-200",
-        "name": "Montravius Lloyd",
-        "unit": "offense",
-        "position": "RB",
-        "height": "6' 0\"",
-        "age": "22",
-        "weight": "220",
-        "stats": "",
-        "logo": "https://raw.githubusercontent.com/TalanK-8/big_board_creator/main/images/logos/BethuneCookmanLogo.png"
-    },
-    {
-        "id": "player-201",
-        "name": "Jayden Limar",
-        "unit": "offense",
-        "position": "RB",
-        "height": "5' 11\"",
-        "age": "22",
-        "weight": "205",
-        "stats": "",
-        "logo": "https://raw.githubusercontent.com/TalanK-8/big_board_creator/main/images/logos/WashingtonLogo.png"
     },
     {
         "id": "player-202",
@@ -2354,17 +2222,6 @@
         "logo": "https://raw.githubusercontent.com/TalanK-8/big_board_creator/main/images/logos/GeorgiaLogo.png"
     },
     {
-        "id": "player-236",
-        "name": "Benjamin Brahmer",
-        "unit": "offense",
-        "position": "TE",
-        "height": "6' 7\"",
-        "age": "22",
-        "weight": "250",
-        "stats": "",
-        "logo": "https://raw.githubusercontent.com/TalanK-8/big_board_creator/main/images/logos/PennStateLogo.png"
-    },
-    {
         "id": "player-237",
         "name": "Andrew Rappleyea",
         "unit": "offense",
@@ -2420,17 +2277,6 @@
         "logo": "https://raw.githubusercontent.com/TalanK-8/big_board_creator/main/images/logos/WashingtonStateLogo.png"
     },
     {
-        "id": "player-242",
-        "name": "Dorian Thomas",
-        "unit": "offense",
-        "position": "TE",
-        "height": "6' 4\"",
-        "age": "22",
-        "weight": "250",
-        "stats": "",
-        "logo": "https://raw.githubusercontent.com/TalanK-8/big_board_creator/main/images/logos/CalLogo.png"
-    },
-    {
         "id": "player-243",
         "name": "Jake Johnson",
         "unit": "offense",
@@ -2462,17 +2308,6 @@
         "weight": "273",
         "stats": "",
         "logo": "https://raw.githubusercontent.com/TalanK-8/big_board_creator/main/images/logos/MississippiStateLogo.png"
-    },
-    {
-        "id": "player-246",
-        "name": "Luke Hasz",
-        "unit": "offense",
-        "position": "TE",
-        "height": "6' 3\"",
-        "age": "23",
-        "weight": "240",
-        "stats": "",
-        "logo": "https://raw.githubusercontent.com/TalanK-8/big_board_creator/main/images/logos/OleMissLogo.png"
     },
     {
         "id": "player-247",
@@ -2968,17 +2803,6 @@
         "weight": "330",
         "stats": "",
         "logo": "https://raw.githubusercontent.com/TalanK-8/big_board_creator/main/images/logos/OklahomaStateLogo.png"
-    },
-    {
-        "id": "player-292",
-        "name": "Trevion Mack",
-        "unit": "offense",
-        "position": "OT",
-        "height": "6' 6\"",
-        "age": "22",
-        "weight": "320",
-        "stats": "",
-        "logo": "https://raw.githubusercontent.com/TalanK-8/big_board_creator/main/images/logos/SyracuseLogo.png"
     },
     {
         "id": "player-293",
