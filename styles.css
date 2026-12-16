@@ -15,15 +15,15 @@
 
 html,
 body {
-    min-width: 1200px;
-    min-height: 100vh;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    overflow: hidden;
 }
 
 body {
     background: #0e1117ff;
     color: #f3f3f3ff;
-    height: 100vh;
-    overflow: hidden;
 }
 
 /* =====================================================
@@ -94,7 +94,7 @@ body {
     flex-wrap: nowrap;
     min-width: 1200px;
     width: 100%;
-    height: calc(100vh - 64px);
+    height: calc(var(--shell-height) - 64px);
 }
 
 /* =====================================================
@@ -411,8 +411,8 @@ body {
 .player-modal .modal-content {
     background-color: #111827ff;
     border-radius: 12px;
-    width: 90vw;
-    height: 90vh;
+    width: 90%;
+    height: 90%;
     max-width: 1600px;
     max-height: 900px;
     padding: 20px;
@@ -1118,4 +1118,20 @@ input[type="number"]::-webkit-inner-spin-button {
 input[type="number"] {
     -moz-appearance: textfield;
     appearance: textfield;
+}
+
+/* =====================================================
+   AUTOMATIC INTERFACE SCALING
+===================================================== */
+
+#app-shell {
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: var(--shell-width);
+    height: var(--shell-height);
+
+    transform: scale(var(--ui-scale));
+    transform-origin: top left;
 }
