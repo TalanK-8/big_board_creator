@@ -18,12 +18,15 @@ body {
     width: 100%;
     height: 100%;
     margin: 0;
+    padding: 0;
     overflow: hidden;
+    position: relative;
 }
 
 body {
     background: #0e1117ff;
     color: #f3f3f3ff;
+    isolation: isolate;
 }
 
 /* =====================================================
@@ -1128,6 +1131,7 @@ input[type="number"] {
     position: absolute;
     top: 0;
     left: 0;
+    overflow: hidden;
 
     width: var(--shell-width);
     height: var(--shell-height);
