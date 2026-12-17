@@ -98,6 +98,7 @@ body {
     min-width: 1200px;
     width: 100%;
     height: calc(var(--shell-height) - 64px);
+    overflow: hidden;
 }
 
 /* =====================================================
@@ -112,6 +113,7 @@ body {
     background: #0e1117;
     color: #f3f3f3ff;
     padding: 12px;
+    height: 100%;
     overflow-y: auto;
 }
 
@@ -290,6 +292,9 @@ body {
     flex: 1 0 700px;
     min-width: 700px;
     padding: 16px;
+    height: 100%;
+    overflow-y: auto;
+    overflow-x: hidden;
 }
 
 .board h1 {
