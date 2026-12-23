@@ -200,6 +200,82 @@
 
     </div>
 
+    <div id="favorites-screen" class="screen" style="display: none;">
+        <div class="favorites-header">
+            <button id="favorites-back-to-board-btn">BIG BOARD</button>
+            <h2>FAVORITES</h2>
+        </div>
+
+        <div class="favorites-board">
+            <div class="round">
+                <h2 class="round-title">FAVORITES</h2>
+
+                <div id="favorites-list" class="rank-list" ondragover="allowDrop(event)"
+                    ondrop="dropIntoFavorites(event)">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="watchlist-screen" class="screen" style="display: none;">
+        <div class="watchlist-header">
+            <button id="watchlist-back-to-board-btn">BIG BOARD</button>
+            <h2>WATCHLIST</h2>
+        </div>
+
+        <div class="watchlist-board">
+            <div class="round">
+                <h2 class="round-title">WATCHLIST</h2>
+
+                <div id="watchlist-list" class="rank-list" ondragover="allowDrop(event)"
+                    ondrop="dropIntoWatchlist(event)">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="player-modal" class="player-modal">
+        <div class="modal-content">
+
+            <span id="modal-close" class="modal-close">&times;</span>
+
+            <!-- Top Player Card -->
+            <div class="profile-card">
+
+                <!-- LEFT SIDE -->
+                <div class="profile-info-section">
+                    <div id="profile-info"></div>
+                </div>
+
+                <!-- RIGHT SIDE -->
+                <div class="profile-actions"></div>
+
+            </div>
+
+            <!-- Profile Tabs -->
+            <div class="profile-tabs">
+                <button class="profile-tab active" data-tab="notes">
+                    Notes
+                </button>
+
+                <button class="profile-tab" data-tab="stats">
+                    Stats
+                </button>
+
+                <button class="profile-tab" data-tab="physicals">
+                    Physicals
+                </button>
+
+                <button class="profile-tab" data-tab="traits">
+                    Traits
+                </button>
+            </div>
+
+
+            <!-- Tab Content -->
+            <div id="profile-tab-content"></div>
+        </div>
+    </div>
     <script src="script.js"></script>
 
     <!-- GRADE EDITOR MODAL -->
@@ -272,6 +348,80 @@
         window.addEventListener("resize", scaleInterface);
         scaleInterface();
     </script>
+
+
+    <!-- SETTINGS MODAL -->
+    <div id="settings-modal" class="settings-modal" aria-hidden="true">
+        <div class="settings-window" role="dialog" aria-modal="true" aria-labelledby="settings-title">
+            <button type="button" id="settings-close" class="settings-close"
+                aria-label="Close settings">&times;</button>
+            <h2 id="settings-title">Settings</h2>
+            <nav class="settings-tabs" aria-label="Settings sections">
+                <button type="button" class="settings-tab active" data-settings-tab="appearance">Appearance</button>
+                <button type="button" class="settings-tab" data-settings-tab="display">Display</button>
+                <button type="button" class="settings-tab" data-settings-tab="sidebar">Player Sidebar</button>
+            </nav>
+
+            <section class="settings-panel active" data-settings-panel="appearance">
+                <h3>Theme</h3>
+                <p class="settings-help">Choose a preset, then customize the accent and background colors if you want.
+                </p>
+                <div id="settings-theme-grid" class="settings-theme-grid"></div>
+                <div class="settings-color-grid">
+                    <label>Accent color
+                        <span class="settings-color-control"><input id="settings-accent-color" type="color"><input
+                                id="settings-accent-hex" type="text" maxlength="7" value="#60a5fa"
+                                aria-label="Accent HEX color"></span>
+                    </label>
+                    <label>Background color
+                        <span class="settings-color-control"><input id="settings-background-color" type="color"><input
+                                id="settings-background-hex" type="text" maxlength="7" value="#0e1117"
+                                aria-label="Background HEX color"></span>
+                    </label>
+                    <label>Panel color
+                        <span class="settings-color-control"><input id="settings-panel-color" type="color"><input
+                                id="settings-panel-hex" type="text" maxlength="7" value="#111827"
+                                aria-label="Panel HEX color"></span>
+                    </label>
+                </div>
+                <div class="settings-actions"><button type="button" id="settings-reset-appearance">Reset
+                        appearance</button></div>
+            </section>
+
+            <section class="settings-panel" data-settings-panel="display">
+                <h3>Display preferences</h3>
+                <label class="settings-toggle"><span><strong>Compact player cards</strong><small>Reduce the spacing and
+                            size of player cards.</small></span><input type="checkbox"
+                        id="setting-compact-cards"></label>
+                <label class="settings-toggle"><span><strong>Show player measurements</strong><small>Show height,
+                            weight, and age on player cards.</small></span><input type="checkbox"
+                        id="setting-show-measurements" checked></label>
+                <label class="settings-toggle"><span><strong>Show overall grades</strong><small>Show graded scores on
+                            player cards.</small></span><input type="checkbox" id="setting-show-grades" checked></label>
+                <label class="settings-toggle"><span><strong>Show round dividers</strong><small>Separate the draft
+                            rounds visually.</small></span><input type="checkbox" id="setting-show-round-dividers"
+                        checked></label>
+                <label class="settings-toggle"><span><strong>Show UDFA section</strong><small>Show or hide the undrafted
+                            free-agent section.</small></span><input type="checkbox" id="setting-show-udfa"
+                        checked></label>
+            </section>
+
+            <section class="settings-panel" data-settings-panel="sidebar">
+                <h3>Default player sorting</h3>
+                <p class="settings-help">This only changes the unplaced player list in the left sidebar. Players already
+                    on your Big Board will not move.</p>
+                <label class="settings-select-label" for="setting-sidebar-sort">Sort sidebar players by</label>
+                <select id="setting-sidebar-sort">
+                    <option value="name">Name (A–Z)</option>
+                    <option value="position">Position</option>
+                    <option value="grade">Grade (highest first)</option>
+                </select>
+            </section>
+            <p class="settings-saved" id="settings-saved-status" aria-live="polite">Changes save automatically.</p>
+        </div>
+    </div>
+
+    <script src="settings.js"></script>
 </body>
 
 </html>

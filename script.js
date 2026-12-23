@@ -196,20 +196,57 @@ function selectPosition(position) {
 
 function renderSidebarPlayers(filterUnit = null, filterPosition = null) {
     const playerList = document.getElementById("player-list");
+    if (!playerList) return;
     playerList.innerHTML = "";
 
-    players.forEach(p => {
-        const unitFilter = filterUnit || selectedUnit;
-        const positionFilter = filterPosition || selectedPosition;
+    const unitFilter = filterUnit || selectedUnit;
+    const positionFilter = filterPosition || selectedPosition;
 
-        if (placedPlayers.has(p.id)) return;
-        if (unitFilter !== "all" && !p.unit.includes(unitFilter)) return;
-        if (
-            positionFilter &&
-            p.position !== positionFilter &&
-            p.secondaryPosition !== positionFilter
-        ) return;
-        if (searchQuery && !p.name.toLowerCase().includes(searchQuery)) return;
+    // Sorting is deliberately limited to unplaced players in the sidebar.
+    // Board placements, Favorites, and Watchlist keep their own saved order.
+    const positionOrder = [
+        ...positionsByUnit.offense,
+        ...positionsByUnit.defense,
+        ...positionsByUnit.special
+    ];
+    const sortMode = (() => {
+        try {
+            return JSON.parse(localStorage.getItem("bigBoardSettings") || "{}").sidebarSort || "name";
+        } catch {
+            return "name";
+        }
+    })();
+
+    const sidebarPlayers = players.filter(p => {
+        if (placedPlayers.has(p.id)) return false;
+        if (unitFilter !== "all" && !p.unit.includes(unitFilter)) return false;
+        if (positionFilter && p.position !== positionFilter && p.secondaryPosition !== positionFilter) return false;
+        if (searchQuery && !p.name.toLowerCase().includes(searchQuery)) return false;
+        return true;
+    });
+
+    sidebarPlayers.sort((a, b) => {
+        if (sortMode === "position") {
+            const aPos = positionOrder.indexOf(a.position);
+            const bPos = positionOrder.indexOf(b.position);
+            const positionCompare = (aPos < 0 ? 999 : aPos) - (bPos < 0 ? 999 : bPos);
+            if (positionCompare !== 0) return positionCompare;
+            return a.name.localeCompare(b.name);
+        }
+
+        if (sortMode === "grade") {
+            const aGrade = calculateOverallGrade(a);
+            const bGrade = calculateOverallGrade(b);
+            if (aGrade === null && bGrade !== null) return 1;
+            if (bGrade === null && aGrade !== null) return -1;
+            if (aGrade !== null && bGrade !== null && aGrade !== bGrade) return bGrade - aGrade;
+            return a.name.localeCompare(b.name);
+        }
+
+        return a.name.localeCompare(b.name);
+    });
+
+    sidebarPlayers.forEach(p => {
 
         const card = document.createElement("div");
         card.className = "player-card";

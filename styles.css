@@ -1144,3 +1144,142 @@ input[type="number"] {
     transform: scale(var(--ui-scale));
     transform-origin: top left;
 }
+
+/* =====================================================
+   SETTINGS SYSTEM
+===================================================== */
+:root {
+    --app-background: #0e1117;
+    --panel-background: #111827;
+    --accent-color: #60a5fa;
+}
+
+body {
+    background: var(--app-background);
+}
+#app-shell .top-bar,
+#app-shell .sidebar { background: var(--app-background); }
+#app-shell .player-card,
+#app-shell .rank-list,
+#app-shell .grade-editor,
+#app-shell .grade-editor-window { background-color: var(--panel-background); }
+#app-shell .settings-theme.selected,
+#app-shell .settings-tab.active { border-color: var(--accent-color); }
+#app-shell .player-card.placement-selected { outline-color: var(--accent-color); }
+
+.settings-modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 5000;
+    background: rgba(0,0,0,.72);
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+}
+.settings-modal.open { display: flex; }
+.settings-window {
+    position: relative;
+    width: min(760px, 94vw);
+    max-height: 88vh;
+    overflow-y: auto;
+    background: var(--panel-background, #111827);
+    color: #f3f4f6;
+    border: 1px solid #374151;
+    border-radius: 14px;
+    padding: 26px;
+    box-shadow: 0 24px 80px rgba(0,0,0,.5);
+}
+.settings-window h2 { font-size: 24px; margin: 0 48px 18px 0; }
+.settings-window h3 { font-size: 17px; margin-bottom: 12px; }
+.settings-close {
+    position: absolute; top: 14px; right: 18px; border: 0; background: transparent;
+    color: #9ca3af; font-size: 32px; cursor: pointer;
+}
+.settings-close:hover { color: #fff; }
+.settings-tabs { display: flex; gap: 8px; border-bottom: 1px solid #374151; margin-bottom: 22px; }
+.settings-tab {
+    border: 1px solid transparent; border-bottom: 2px solid transparent; border-radius: 7px 7px 0 0;
+    padding: 10px 16px; background: transparent; color: #cbd5e1; cursor: pointer;
+}
+.settings-tab:hover { background: rgba(255,255,255,.06); }
+.settings-tab.active { color: #fff; border-color: #374151; border-bottom-color: var(--accent-color); }
+.settings-panel { display: none; }
+.settings-panel.active { display: block; }
+.settings-help { color: #9ca3af; font-size: 13px; margin: -4px 0 16px; line-height: 1.5; }
+.settings-theme-grid { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 9px; margin-bottom: 22px; }
+.settings-theme {
+    display: flex; flex-direction: column; gap: 7px; padding: 9px; text-align: left;
+    border: 1px solid #374151; border-radius: 8px; background: rgba(0,0,0,.12); color: inherit; cursor: pointer;
+}
+.settings-theme:hover { border-color: #9ca3af; }
+.settings-theme.selected { border: 2px solid var(--accent-color); padding: 8px; }
+.settings-theme-swatches { display: flex; height: 23px; overflow: hidden; border-radius: 4px; }
+.settings-theme-swatches i { flex: 1; }
+.settings-theme span:last-child { font-size: 12px; }
+.settings-color-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 12px; }
+.settings-color-grid label { display: flex; flex-direction: column; gap: 8px; color: #d1d5db; font-size: 13px; }
+.settings-color-control { display: flex; gap: 6px; }
+.settings-color-control input[type=color] { width: 42px; height: 36px; padding: 2px; border: 1px solid #4b5563; border-radius: 6px; background: #1f2937; }
+.settings-color-control input[type=text] { width: 100%; min-width: 0; padding: 7px; border: 1px solid #4b5563; border-radius: 6px; background: #1f2937; color: #f9fafb; }
+.settings-actions { margin-top: 18px; }
+.settings-actions button { padding: 9px 13px; border: 1px solid #4b5563; border-radius: 7px; background: #1f2937; color: #fff; cursor: pointer; }
+.settings-toggle { display: flex; justify-content: space-between; align-items: center; gap: 18px; padding: 14px 0; border-bottom: 1px solid rgba(148,163,184,.2); cursor: pointer; }
+.settings-toggle strong, .settings-toggle small { display: block; }
+.settings-toggle strong { font-size: 14px; }
+.settings-toggle small { color: #9ca3af; margin-top: 4px; font-size: 12px; }
+.settings-toggle input { width: 18px; height: 18px; accent-color: var(--accent-color); flex: 0 0 auto; }
+.settings-select-label { display: block; margin: 18px 0 8px; font-size: 13px; color: #d1d5db; }
+#setting-sidebar-sort { width: 100%; padding: 10px; border-radius: 7px; border: 1px solid #4b5563; background: #1f2937; color: #fff; }
+.settings-saved { margin-top: 22px; color: #9ca3af; font-size: 11px; text-align: right; }
+
+/* Display preferences */
+body.hide-player-measurements .player-card .player-info p { display: none !important; }
+body.hide-player-grades .card-grade-container { display: none !important; }
+body.hide-udfa .round[data-round="8"] { display: none !important; }
+body.show-round-dividers #big-board-screen .board > .round:not(:last-child) { border-bottom: 1px solid rgba(148,163,184,.28); padding-bottom: 14px; }
+body.hide-round-dividers #big-board-screen .board > .round { border-bottom: 0 !important; padding-bottom: 0 !important; }
+body.compact-player-cards .player-card { padding-top: 4px !important; padding-bottom: 4px !important; gap: 4px !important; }
+body.compact-player-cards .sidebar .player-card .school_logo { width: 36px; height: 36px; }
+body.compact-player-cards .player-card .player-info h3 { font-size: 16px; }
+body.compact-player-cards .player-card .player-info p { font-size: 12px; }
+body.compact-player-cards .card-grade { width: 36px; height: 36px; font-size: 13px; }
+
+@media (max-width: 700px) {
+    .settings-window { padding: 18px; }
+    .settings-theme-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+    .settings-color-grid { grid-template-columns: 1fr; }
+    .settings-tab { padding: 9px 10px; font-size: 12px; }
+}
+
+
+/* Theme-aware site surfaces and readable light/dark text */
+#app-shell { color: var(--app-text, #f3f4f6); }
+#app-shell .top-bar,
+#app-shell .sidebar,
+#app-shell .board,
+#app-shell .favorites-board,
+#app-shell .watchlist-board { background-color: var(--app-background); color: var(--app-text); }
+#app-shell .player-card,
+#app-shell .rank-list,
+#app-shell .grade-editor,
+#app-shell .grade-editor-window { background-color: var(--panel-background); color: var(--app-text); }
+#app-shell .main-title,
+#app-shell .sidebar h2,
+#app-shell .round-title,
+#app-shell .player-position,
+#app-shell .player-card .player-info h3,
+#app-shell .player-card .player-info p { color: var(--app-text); }
+#app-shell .search-bar,
+#app-shell .unit-buttons button,
+#app-shell .position-buttons button,
+#app-shell .top-bar button { background-color: var(--control-background); color: var(--app-text); }
+#app-shell .card-grade { background-color: var(--control-background); color: var(--app-text); border-color: var(--border-color); }
+#app-shell .rank-list { border-color: var(--border-color); }
+#app-shell .player-card { border: 1px solid transparent; }
+#app-shell .player-card.placement-selected { outline-color: var(--accent-color); }
+#app-shell .placement-btn { border-color: var(--accent-color); }
+#app-shell .settings-window { background: var(--panel-background); color: var(--app-text); border-color: var(--border-color); }
+#app-shell .settings-help,
+#app-shell .settings-toggle small,
+#app-shell .settings-saved { color: var(--muted-text); }
